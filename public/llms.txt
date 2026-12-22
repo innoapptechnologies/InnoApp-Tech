@@ -1,0 +1,31 @@
+# InnoApp Technologies
+
+> Independent software development & digital marketing studio based in Old Washermenpet, Chennai-21, Tamil Nadu, India, delivering services worldwide.
+
+## Company Overview
+- **Name**: InnoApp Technologies
+- **Founders**: Syed Afrid M (Founder & CEO), Aafrin Fathima S (Founder & MD)
+- **Office / Outlet**: Old Washermenpet, Chennai-21, Tamil Nadu 600021, India (Only physical outlet)
+- **Service Area**: Worldwide
+- **Website**: https://www.innoapptechnologies.in
+- **Email**: innoapptechnologies@gmail.com
+- **Phone / WhatsApp**: +91 7200661807
+- **Instagram**: https://www.instagram.com/innoapptechnologies.in
+- **Facebook**: https://www.facebook.com/innoapptechnologies
+- **LinkedIn**: https://www.linkedin.com/company/innoapp-technologies
+
+## Services
+- [Website Development](https://www.innoapptechnologies.in/services/website-development): High-performance responsive websites with React, Next.js, HTML/CSS/JS.
+- [Web Applications](https://www.innoapptechnologies.in/services/web-applications): Full-stack web apps, dashboards, and enterprise platforms.
+- [SaaS / ERP Systems](https://www.innoapptechnologies.in/services/saas-erp): Multi-tenant SaaS platforms and custom ERP systems.
+- [AI Automation](https://www.innoapptechnologies.in/services/ai-automation): Chatbots, NLP, predictive analytics, and workflow automation.
+- [Mobile Applications](https://www.innoapptechnologies.in/services/mobile-applications): Cross-platform (Flutter, React Native) and native iOS/Android apps.
+- [Custom Software](https://www.innoapptechnologies.in/services/custom-software): Tailored software engineered for unique business workflows.
+- [Digital Marketing](https://www.innoapptechnologies.in/services/digital-marketing): Ad shoots, product shoots, content creation, social media account handling, SEO, Meta & Google Ads.
+- [UI/UX & Brand Identity](https://www.innoapptechnologies.in/services/ui-ux-branding): Logo design, brand identity systems, UI/UX design, and prototyping.
+
+## Featured Work & Clients
+- [Mehfil Cafe](https://www.innoapptechnologies.in/work/mehfil-cafe): Website & Logo Design (https://www.mehfilcafe.in)
+- [White Gold](https://www.innoapptechnologies.in/work/white-gold): Logo Design & Brand Identity
+- [Aadil Solar Energy](https://www.innoapptechnologies.in/work/aadil-solar-energy): Website Development on Linux Server (https://www.aadilsolarenergy.com)
+- [VCAN 3D](https://www.innoapptechnologies.in/work/vcan-3d): Interactive 3D Web Experience (https://www.vcan3d.com)
